@@ -13,7 +13,7 @@ import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
 
 import com.example.demorest.model.Contato;
-import com.example.demorest.repository.ContatoRepository;`
+import com.example.demorest.repository.ContatoRepository;
 
 @RestController
 @RequestMapping({ "/contatos" })
